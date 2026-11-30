@@ -1,0 +1,126 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\3\\CoursesApi Day01\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E72CDABA-8929-4348-82DE-BBDF1A2F48DB}|CoursesApi\\CoursesApi.csproj|d:\\3\\coursesapi day01\\coursesapi\\controllers\\coursecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E72CDABA-8929-4348-82DE-BBDF1A2F48DB}|CoursesApi\\CoursesApi.csproj|solutionrelative:coursesapi\\controllers\\coursecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E72CDABA-8929-4348-82DE-BBDF1A2F48DB}|CoursesApi\\CoursesApi.csproj|d:\\3\\coursesapi day01\\coursesapi\\migrations\\20261130074446_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E72CDABA-8929-4348-82DE-BBDF1A2F48DB}|CoursesApi\\CoursesApi.csproj|solutionrelative:coursesapi\\migrations\\20261130074446_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E72CDABA-8929-4348-82DE-BBDF1A2F48DB}|CoursesApi\\CoursesApi.csproj|d:\\3\\coursesapi day01\\coursesapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E72CDABA-8929-4348-82DE-BBDF1A2F48DB}|CoursesApi\\CoursesApi.csproj|solutionrelative:coursesapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E72CDABA-8929-4348-82DE-BBDF1A2F48DB}|CoursesApi\\CoursesApi.csproj|d:\\3\\coursesapi day01\\coursesapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E72CDABA-8929-4348-82DE-BBDF1A2F48DB}|CoursesApi\\CoursesApi.csproj|solutionrelative:coursesapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E72CDABA-8929-4348-82DE-BBDF1A2F48DB}|CoursesApi\\CoursesApi.csproj|d:\\3\\coursesapi day01\\coursesapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E72CDABA-8929-4348-82DE-BBDF1A2F48DB}|CoursesApi\\CoursesApi.csproj|solutionrelative:coursesapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E72CDABA-8929-4348-82DE-BBDF1A2F48DB}|CoursesApi\\CoursesApi.csproj|d:\\3\\coursesapi day01\\coursesapi\\models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E72CDABA-8929-4348-82DE-BBDF1A2F48DB}|CoursesApi\\CoursesApi.csproj|solutionrelative:coursesapi\\models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CourseController.cs",
+              "DocumentMoniker": "D:\\3\\CoursesApi Day01\\CoursesApi\\Controllers\\CourseController.cs",
+              "RelativeDocumentMoniker": "CoursesApi\\Controllers\\CourseController.cs",
+              "ToolTip": "D:\\3\\CoursesApi Day01\\CoursesApi\\Controllers\\CourseController.cs",
+              "RelativeToolTip": "CoursesApi\\Controllers\\CourseController.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAuwBYAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T07:47:38.981Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "20261130074446_InitialCreate.cs",
+              "DocumentMoniker": "D:\\3\\CoursesApi Day01\\CoursesApi\\Migrations\\20261130074446_InitialCreate.cs",
+              "RelativeDocumentMoniker": "CoursesApi\\Migrations\\20261130074446_InitialCreate.cs",
+              "ToolTip": "D:\\3\\CoursesApi Day01\\CoursesApi\\Migrations\\20261130074446_InitialCreate.cs",
+              "RelativeToolTip": "CoursesApi\\Migrations\\20261130074446_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T07:44:47.413Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\3\\CoursesApi Day01\\CoursesApi\\Program.cs",
+              "RelativeDocumentMoniker": "CoursesApi\\Program.cs",
+              "ToolTip": "D:\\3\\CoursesApi Day01\\CoursesApi\\Program.cs",
+              "RelativeToolTip": "CoursesApi\\Program.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBQAAABlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T07:39:33.897Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\3\\CoursesApi Day01\\CoursesApi\\appsettings.json",
+              "RelativeDocumentMoniker": "CoursesApi\\appsettings.json",
+              "ToolTip": "D:\\3\\CoursesApi Day01\\CoursesApi\\appsettings.json",
+              "RelativeToolTip": "CoursesApi\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-11-30T07:37:21.589Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\3\\CoursesApi Day01\\CoursesApi\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "CoursesApi\\Data\\AppDbContext.cs",
+              "ToolTip": "D:\\3\\CoursesApi Day01\\CoursesApi\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "CoursesApi\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T07:35:44.805Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Course.cs",
+              "DocumentMoniker": "D:\\3\\CoursesApi Day01\\CoursesApi\\Models\\Course.cs",
+              "RelativeDocumentMoniker": "CoursesApi\\Models\\Course.cs",
+              "ToolTip": "D:\\3\\CoursesApi Day01\\CoursesApi\\Models\\Course.cs",
+              "RelativeToolTip": "CoursesApi\\Models\\Course.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T07:34:06.147Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
